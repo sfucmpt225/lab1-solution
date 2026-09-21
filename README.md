@@ -58,7 +58,7 @@ Include `default` keyword in the `noShowFee()` method header.
 </details>
 
 ## Submission
-Submit to Canvas
+Zip the project directory and submit to Canvas
 
 ## Rubric
 | Criterion | ✓ Yes (1 pt) | ✗ No (0 pts) |
