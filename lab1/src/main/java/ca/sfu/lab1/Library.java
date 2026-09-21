@@ -37,7 +37,7 @@ public class Library {
     // Returns the item with exactly this title, or null if there is none.
     public LibraryItem findByTitle(String title) {
         for (LibraryItem item : items) {
-            if (item.title.equals(title)) {
+            if (item.title.toLowerCase().equals(title.toLowerCase())) {
                 return item;
             }
         }
